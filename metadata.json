@@ -1,0 +1,6 @@
+{
+  "name": "Apex Run",
+  "description": "High-graphics 3D coastal highway car racing game with scalable Low, Medium, and High quality modes for smooth play on any device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
